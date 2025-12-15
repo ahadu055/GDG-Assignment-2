@@ -1,0 +1,27 @@
+h1{
+    text-align: center;
+    font-weight: bold;
+}
+#aboutMe{
+   color: blueviolet;
+    background-color: aqua;
+    font-size: 22px;
+  font-weight: 500;
+     
+}
+.infoBox{
+    padding: auto 6opx ;
+    border: 9px solid black;
+    margin: 25px;
+    text-align: center;
+}
+nav{
+    color: palevioletred;
+    font-size: large;
+    font-weight: 100;
+    
+}
+nav ul li{
+    display: inline;
+}
+   
